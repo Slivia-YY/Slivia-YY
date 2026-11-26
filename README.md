@@ -1,80 +1,73 @@
 # Hi there! 👋 I'm Canqi Qiu
 
-I'm an AI engineering student who enjoys turning ideas into tools.
+I'm a student and researcher interested in **Large Language Models, Information Extraction, and Biomedical Natural Language Processing**.
 
-Rather than chasing every new model, I'm more interested in a long-term question:
+My research focuses on a fundamental question:
 
-> **How can AI help people understand, communicate, and think more effectively—not just automate tasks?**
+> **How can large language models transform unstructured information into reliable, structured, and reusable knowledge?**
 
-I enjoy looking for the underlying structure behind seemingly unrelated things. Sometimes that means reading research papers, sometimes analyzing human communication, and sometimes building AI applications. Different problems often share similar patterns, and discovering those patterns is what motivates me to build.
+I'm particularly interested in extracting complex information from scientific and biomedical literature, preserving its semantic meaning, and making it useful for downstream research.
+
+Beyond improving extraction accuracy, I care about how extracted information can be evaluated, organized, and ultimately trusted.
 
 ---
 
-## 🚀 What I'm Exploring
+## 🔬 Research Interests
 
-My current interests include:
+- **LLM-based Information Extraction** — Structured information extraction from long and complex documents.
+- **Biomedical NLP** — Biomedical entity recognition, relation extraction, and semantic understanding.
+- **Prompt Engineering** — Modular and transferable extraction frameworks.
+- **Extraction Reliability** — Error analysis, consistency, cross-domain generalization, and evaluation.
+- **Knowledge Engineering** — Transforming extracted information into structured and traceable knowledge.
+- **Automated Evidence Synthesis** — Applying LLM-extracted data to systematic reviews and meta-analysis.
 
-- 🤖 AI Agents
-- 🧠 Human-AI Collaboration
-- 📚 Knowledge Discovery
-- ✍️ Scientific Writing Assistance
-- 🔍 Information Understanding
-- 💡 AI for Research & Creativity
+---
 
-Although these topics look different, they all point toward one goal:
+## 🧪 Current Research
 
-> **Using AI to reduce cognitive complexity while preserving human judgment and creativity.**
+My current work explores the use of large language models for structured information extraction from biomedical literature, with a particular focus on:
+
+- Developing modular extraction frameworks for complex scientific documents.
+- Investigating extraction performance across different biomedical research topics.
+- Understanding semantic errors and their impact on downstream analyses.
+- Constructing biomedical knowledge graphs through entity and relation extraction.
+- Exploring the practical use of LLM-generated structured data in evidence synthesis.
+
+I am especially interested in bridging the gap between **successful information extraction and meaningful downstream use**.
 
 ---
 
 ## 🛠️ Projects
 
-I enjoy building small but practical tools that solve real problems.
+I enjoy building tools that turn research questions into practical systems.
 
-Some examples include:
+- **RedPuzzle** — Exploring structured knowledge extraction and research discovery from scientific literature.
+- **Biomedical Information Extraction** — Developing LLM-based frameworks for extracting structured evidence from biomedical research papers.
+- **Biomedical Knowledge Graph** — Exploring literature-based entity extraction, relation extraction, and knowledge integration.
+- **SayWhat** — An AI-powered tool that transforms ambiguous workplace conversations into clear action items and professional responses.
 
-- **SayWhat** — Translate vague workplace conversations into clear action items and professional responses.
-- **RedPuzzle** — Explore hidden research opportunities by extracting structured knowledge from scientific literature.
-- *(More projects are always under construction...)*
-
-I don't build projects simply to demonstrate technology.
-
-I build them to test ideas.
+More research projects and experimental tools are under development.
 
 ---
 
-## 💭 My Philosophy
+## 💭 Research Philosophy
 
-I believe technology should amplify human thinking rather than replace it.
+I believe the value of information extraction lies not only in what a model can extract, but also in what researchers can reliably do with the extracted information.
 
-AI is most valuable when it helps people:
+A useful extraction system should produce information that is:
 
-- ask better questions,
-- discover hidden connections,
-- communicate more clearly,
-- and make more informed decisions.
+- **Accurate** — Faithful to the original source.
+- **Structured** — Ready for computational use.
+- **Traceable** — Connected to supporting evidence.
+- **Transferable** — Applicable across different research topics.
+- **Reliable** — Suitable for downstream scientific analysis.
 
-To me, AI is not just an answer generator.
-
-It's a thinking partner.
-
----
-
-## 🌱 Currently Learning
-
-I'm continuously exploring:
-
-- Large Language Models
-- Agent Systems
-- Retrieval & Knowledge Graphs
-- AI Product Design
-- Human-Computer Interaction
-- Research Workflow
+My long-term interest is in developing LLM-based methods that make scientific knowledge more accessible, computable, and useful.
 
 ---
 
 ## 📫 Let's Connect
 
-I'm always happy to exchange ideas about AI, research, open source, or anything interesting.
+I'm interested in research collaborations and open-source projects related to large language models, information extraction, biomedical NLP, and knowledge engineering.
 
-If one of my projects is helpful, feel free to leave a ⭐ or start a discussion.
+Feel free to explore my repositories, share your ideas, or start a discussion.
