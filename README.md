@@ -71,3 +71,5 @@ My long-term interest is in developing LLM-based methods that make scientific kn
 I'm interested in research collaborations and open-source projects related to large language models, information extraction, biomedical NLP, and knowledge engineering.
 
 Feel free to explore my repositories, share your ideas, or start a discussion.
+
+Email：canqiqiu0514@outlook.com
